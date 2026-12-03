@@ -24,7 +24,9 @@ define('GOOGLE_CLIENT_ID',     $_ENV['GOOGLE_CLIENT_ID']     ?? '');
 define('GOOGLE_CLIENT_SECRET', $_ENV['GOOGLE_CLIENT_SECRET'] ?? '');
 define('GOOGLE_REDIRECT_URI',  $_ENV['GOOGLE_REDIRECT_URI']  ?? BASE_URL . '/auth/google-callback.php');
 
-define('BASE_URL','http://localhost/IAS-IT34A-1');
+
+
+define('BASE_URL','http://localhost/IT34A');
 
 $user_id = "root" ?? null;
 $user_email = "root" ?? null;
