@@ -132,7 +132,7 @@ if($action == 'export'){
                     <th>Record ID</th>
                     <th>User ID</th>
                     <th>User Email</th>
-                    <th>Action</th>
+                    <th>Action</th> 
                     <th>Status</th>
                     <th>IP Address</th>
                     <th>User Agent</th>
